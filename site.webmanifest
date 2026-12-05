@@ -1,7 +1,11 @@
 {
+  "id": "/",
   "name": "Reca Court Hotels",
   "short_name": "Reca Court",
-  "start_url": "./",
+  "description": "Garden cottages, a restaurant, a bar & grill and an events garden in Wazo-Mivumoni, Dar es Salaam.",
+  "lang": "en",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#f1f4e6",
   "theme_color": "#1e4a34",

@@ -313,6 +313,9 @@ section[id] { scroll-margin-top: 5rem; }
 .vm div { padding-left: var(--sp-4); border-left: 3px solid var(--lime-deep); }
 .vm dt { font-weight: 700; color: var(--bamboo); }
 .vm dd { margin: var(--sp-1) 0 0; color: var(--ink-2); }
+.notice { margin: var(--sp-6) 0 0; padding-top: var(--sp-4); border-top: 1px solid var(--line); font-size: var(--fs-sm); color: var(--ink-2); }
+/* reads as plain text: no colour, underline or pointer until it is used */
+.quiet-link { color: inherit; text-decoration: none; cursor: text; }
 .board { background: var(--mist); border-radius: var(--r-3); padding: var(--sp-6); }
 .board__title { margin-bottom: var(--sp-3); }
 .board ul { margin: 0; padding: 0; list-style: none; }

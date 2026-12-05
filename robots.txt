@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://reca.co.tz/sitemap.xml
